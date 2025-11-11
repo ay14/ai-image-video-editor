@@ -1,0 +1,13 @@
+[project]
+name = "ai-video-editor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google-genai>=1.49.0",
+    "moviepy>=2.2.1",
+    "opencv-python>=4.12.0.88",
+    "pillow>=11.3.0",
+]
